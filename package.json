@@ -1,0 +1,16 @@
+{
+  "name": "deepa-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Deepa Wagle's portfolio: MongoDB, Express, React, Node",
+  "scripts": {
+    "install-all": "npm install && npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently -n api,web -c yellow,cyan \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm install --prefix client && npm run build --prefix client",
+    "start": "npm start --prefix server",
+    "seed": "npm run seed --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
